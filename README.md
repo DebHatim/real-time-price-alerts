@@ -11,7 +11,7 @@
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED)](https://www.docker.com/)
 [![JWT](https://img.shields.io/badge/Auth-JWT-black)]()
 [![OpenAPI](https://img.shields.io/badge/API%20Docs-Swagger-85EA2D)](https://api-alertas.hatimdebboun.dev/swagger-ui/index.html)
-[![CI](https://github.com/DebHatim/alertas-tiempo-real/actions/workflows/ci.yml/badge.svg)](https://github.com/DebHatim/alertas-tiempo-real/actions/workflows/ci.yml)
+[![CI](https://github.com/DebHatim/real-time-price-alerts/actions/workflows/ci.yml/badge.svg)](https://github.com/DebHatim/real-time-price-alerts/actions/workflows/ci.yml)
 [![Portfolio](https://img.shields.io/badge/Portfolio-hatimdebboun.dev-emerald)](https://hatimdebboun.dev)
 
 A platform where users set custom alerts on products and get real-time notifications when the price drops below their
@@ -127,8 +127,8 @@ shipping something untested by accident.
 1. Clone the repository and copy the environment variables template:
 
 ```bash
-git clone https://github.com/DebHatim/alertas-tiempo-real.git
-cd alertas-tiempo-real
+git clone https://github.com/DebHatim/real-time-price-alerts.git
+cd real-time-price-alerts
 cp .env.example .env
 ```
 
